@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  
+}
+
+
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+
+  background: #493104FF;
+  user-select: none;
+  -webkit-app-region: drag;
+  overflow: hidden;
+}
+
+.app {
+  padding: 16px;
+  
+}
+
+button,
+input,
+textarea,
+select {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
+
+.main{
+background-color: #493104FF;
+height: 100%;
+}
+.calender{
+  background-color: #8b3838FF;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  margin:20px;
+  overflow: hidden;
+}
+.top-banner{
+  background-color: #e6131333;
+  box-shadow: 4px 4px 4px 0px #00000033;
+  margin: 17px;
+  padding: 2px;
+  justify-items: center;
+}
+.top-banner h2{
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.bottom-banner{
+  background-color: #b67e175F;
+  box-shadow: 4px 4px 4px 0px #00000033;
+  margin:18px;
+  padding: 10px;
+}
+
+.year{
+  margin: 2px;
+  justify-self: flex-end;
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.time{
+  margin: 2px;
+  justify-self: flex-start;
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bottom-banner .day{
+  font-size: x-large;
+  justify-self: center;
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.month{
+font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  margin:2px;
+}
+
